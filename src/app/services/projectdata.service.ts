@@ -58,6 +58,7 @@ export class ProjectdataService {
         }
       ],
       stacklevel: 'Fullstack',
+      isActive: false,
       githubSrc: 'https://github.com/Anna-Fritz/videoflix',
       githubSrcBackend: 'https://github.com/Anna-Fritz/videoflix_backend',
       liveTestSrc: 'https://annafritz.de/videoflix',
@@ -92,6 +93,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Backend',
+    isActive: true,
     githubSrc: 'https://github.com/Anna-Fritz/coder-backend',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de/coderr',
@@ -125,6 +127,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Frontend',
+    isActive: true,
     githubSrc: 'https://github.com/Anna-Fritz/portfolio',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de',
@@ -153,6 +156,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Frontend',
+    isActive: true,
     githubSrc: 'https://github.com/Anna-Fritz/El_pollo_loco',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de/el_pollo_loco',
@@ -191,6 +195,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Fullstack',
+    isActive: true,
     githubSrc: 'https://github.com/Anna-Fritz/JOIN_Kanban_board',
     githubSrcBackend: 'https://github.com/Anna-Fritz/join_backend',
     liveTestSrc: 'https://annafritz.de/join',
@@ -224,6 +229,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Frontend',
+    isActive: true,
     githubSrc: 'https://github.com/Anna-Fritz/pokedex',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de/pokedex',

@@ -103,6 +103,10 @@ export class SkillsetComponent {
       src: 'assets/icons/skills_backend/sql.svg'
     },
     {
+      name: 'PostgreSQL',
+      src: 'assets/icons/skills_backend/postgresql.svg'
+    },
+    {
       name: 'Linux',
       src: 'assets/icons/skills_backend/linux.svg'
     },

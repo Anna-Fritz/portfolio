@@ -6,6 +6,7 @@ export interface Project {
     descriptionDE: string,
     skills: { icon: string, name: string, separator?: string}[],
     stacklevel: string,
+    isActive: boolean,
     githubSrc: string,
     githubSrcBackend: string,
     liveTestSrc: string,
