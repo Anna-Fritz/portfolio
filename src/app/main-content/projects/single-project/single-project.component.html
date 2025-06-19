@@ -49,8 +49,13 @@
         <div class="title">
           {{ projectdata.project[projectdata.index].name }}
         </div>
+
       </div>
       <div class="main-details">
+        <div class="stacklevel">
+          {{ projectdata.project[projectdata.index].stacklevel }}
+        </div>
+
         <div class="subtitle">{{ "kindOfProject" | translate}}</div>
         @if (projectdata.isEN) {
           <p>{{ projectdata.project[projectdata.index].descriptionEN }}</p>
@@ -67,33 +72,31 @@
           }
         </div>
       </div>
-      @if (projectdata.project[projectdata.index].isActive) {
-        <div class="buttons">
+      <div class="buttons" [ngStyle]="{opacity: projectdata.project[projectdata.index].isActive ? '1' : '0'}">
+        <a
+          class="btn"
+          href="{{ projectdata.project[projectdata.index].githubSrc }}"
+          target="_blank" rel="noopener noreferrer">
+          <div>Github</div>
+          <img src="assets/icons/arrow-right-up-green.svg" />
+        </a>
+        <a
+          class="btn"
+          href="{{ projectdata.project[projectdata.index].liveTestSrc }}"
+          target="_blank" rel="noopener noreferrer">
+          <div>Live Test</div>
+          <img src="assets/icons/arrow-right-up-green.svg" />
+        </a>
+        @if (projectdata.project[projectdata.index].stacklevel === 'Fullstack') {
           <a
-            class="btn"
-            href="{{ projectdata.project[projectdata.index].githubSrc }}"
-            target="_blank" rel="noopener noreferrer">
-            <div>Github</div>
-            <img src="assets/icons/arrow-right-up-green.svg" />
-          </a>
-          <a
-            class="btn"
-            href="{{ projectdata.project[projectdata.index].liveTestSrc }}"
-            target="_blank" rel="noopener noreferrer">
-            <div>Live Test</div>
-            <img src="assets/icons/arrow-right-up-green.svg" />
-          </a>
-          @if (projectdata.project[projectdata.index].stacklevel === 'Fullstack') {
-            <a
-            class="btn"
-            href="{{ projectdata.project[projectdata.index].githubSrc }}"
-            target="_blank" rel="noopener noreferrer">
-            <div>Backend</div>
-            <img src="assets/icons/arrow-right-up-green.svg" />
-          </a>
-          }
-        </div>
-      }
+          class="btn"
+          href="{{ projectdata.project[projectdata.index].githubSrcBackend }}"
+          target="_blank" rel="noopener noreferrer">
+          <div>Backend</div>
+          <img src="assets/icons/arrow-right-up-green.svg" />
+        </a>
+        }
+      </div>
     </div>
   </div>
 

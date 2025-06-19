@@ -2,11 +2,12 @@ import { Component, inject, Renderer2 } from '@angular/core';
 import { ProjectdataService } from '../../../services/projectdata.service';
 import { TranslationService } from '../../../services/translation.service';
 import { TranslateModule } from '@ngx-translate/core';
+import { NgClass, NgStyle } from '@angular/common';
 
 @Component({
   selector: 'app-single-project',
   standalone: true,
-  imports: [TranslateModule],
+  imports: [TranslateModule, NgStyle],
   templateUrl: './single-project.component.html',
   styleUrl: './single-project.component.scss'
 })
