@@ -57,7 +57,7 @@ export class SkillsetComponent {
       src: 'assets/icons/skills/git.svg'
     },
     {
-      name: 'Rest-Api',
+      name: 'REST API',
       src: 'assets/icons/skills/api.svg'
     },
     {
@@ -90,10 +90,14 @@ export class SkillsetComponent {
       name: 'Django',
       src: 'assets/icons/skills_backend/django.svg'
     },
-    // {
-    //   name: 'DRF',
-    //   src: 'assets/icons/skills_backend/drf.svg'
-    // },
+    {
+      name: 'REST API',
+      src: 'assets/icons/skills/api.svg'
+    },
+    {
+      name: 'Linux',
+      src: 'assets/icons/skills_backend/linux.svg'
+    },
     {
       name: 'Docker',
       src: 'assets/icons/skills_backend/docker.svg'
@@ -107,13 +111,14 @@ export class SkillsetComponent {
       src: 'assets/icons/skills_backend/postgresql.svg'
     },
     {
-      name: 'Linux',
-      src: 'assets/icons/skills_backend/linux.svg'
-    },
-    {
       name: 'Postman',
       src: 'assets/icons/skills_backend/postman.svg'
+    },
+    {
+      name: 'Nginx',
+      src: 'assets/icons/skills_backend/nginx.svg'
     }
+
   ];
 
   toggleStackIcons() {

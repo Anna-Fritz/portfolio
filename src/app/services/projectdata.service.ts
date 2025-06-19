@@ -89,12 +89,17 @@ export class ProjectdataService {
       },
       {
         icon: 'assets/icons/project_skills_backend/docker.svg',
-        name: 'Docker'
+        name: 'Docker',
+        separator: '|'
+      },
+      {
+        icon: 'assets/icons/project_skills_backend/nginx.svg',
+        name: 'Nginx'
       }
     ],
     stacklevel: 'Backend',
     isActive: true,
-    githubSrc: 'https://github.com/Anna-Fritz/coder-backend',
+    githubSrc: 'https://github.com/Anna-Fritz/coderr_backend',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de/coderr',
     img: 'assets/img/coderr.gif',
@@ -127,7 +132,7 @@ export class ProjectdataService {
       }
     ],
     stacklevel: 'Frontend',
-    isActive: true,
+    isActive: false,
     githubSrc: 'https://github.com/Anna-Fritz/portfolio',
     githubSrcBackend: '',
     liveTestSrc: 'https://annafritz.de',
