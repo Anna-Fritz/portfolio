@@ -103,6 +103,24 @@ section {
                     width: 100%;
                 }  
             }
+            .secret-message {
+                position: absolute;
+                z-index: 5;
+                width: 56px;
+                top: 32px;
+                left: 32px;
+                font-family: "Karla";
+                font-size: 16px;
+                line-height: 2;
+                font-weight: 700;
+                color: #b9b9c0;
+                text-wrap: wrap;
+                text-align: center;
+                @media(max-width: 412px) {
+                    top: 14px;
+                    left: 20px;
+                }
+            }
         }
         .about-me-cont{
             @include dFlex($ai: flex-start, $jc: flex-end);
