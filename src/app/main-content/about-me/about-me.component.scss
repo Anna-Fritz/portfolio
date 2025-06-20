@@ -109,7 +109,7 @@ section {
             position: absolute;
             z-index: 1;
             top: 8%;
-            right: 8vw;
+            right: 8%;
             font-family: "Karla";
             font-size: 24px;
             line-height: 2;
@@ -117,7 +117,7 @@ section {
             color: #b9b9c0;
             @media(max-width: 1150px) {
                 right: 0;
-                font-size: 22px;
+                font-size: 20px;
             }
             @media(max-width: 850px) {
                 width: auto;
@@ -128,11 +128,10 @@ section {
                 transform: translateX(-50%);
             }
             @media(max-width: 660px) {
-                top: 28%;
+                top: 30%;
                 font-size: 18px !important;
             }
             @media(max-width: 450px) {
-                top: 30%;
                 width: 150px;
                 line-height: 1.5;
                 text-wrap: wrap;
@@ -145,12 +144,19 @@ section {
         .about-me-cont{
             position: relative;
             z-index: 2;
-            background-color: $bgColor;
             @include dFlex($ai: flex-start, $jc: flex-end);
             flex-direction: column;
             padding-top: 200px;
             @media(max-width: 850px) {
                 margin-top: 56px;
+            }
+            .hide-secret {
+                position: absolute;
+                top: 0;
+                z-index: 3;
+                height: 200px;
+                width: 100%;
+                background-color: $bgColor;
             }
             .about-me-description {
                 font-size: 24px;

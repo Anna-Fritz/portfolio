@@ -58,19 +58,13 @@ export class AboutMeComponent implements OnInit {
       target.style.setProperty('mask-image', mask);
       target.style.setProperty('-webkit-mask-image', mask);
     }
-    // const target = event.target as HTMLElement;
-    // const rect = target.getBoundingClientRect();
-    // const x = event.clientX - rect.left;
-    // const y = event.clientY - rect.top;
-  
-    // const mask = `radial-gradient(circle 150px at ${x}px ${y}px, transparent 0%, black 100%)`;
-  
-    // target.style.setProperty('mask-image', mask);
-    // target.style.setProperty('-webkit-mask-image', mask);
   }
 
-  hideMask() {
+  hideMask(event:MouseEvent) {
     this.mask = 'none';
+    const target = event.target as HTMLElement;
+    target.style.removeProperty('mask-image');
+    target.style.removeProperty('-webkit-mask-image');
   }
 
   toggleFlashlightCursor() {

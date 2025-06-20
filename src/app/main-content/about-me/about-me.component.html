@@ -14,7 +14,7 @@
             </div>
         } @else {
             <div (mouseenter)="showStripes(stripes)" (mousemove)="onMouseMove($event)"
-            (mouseleave)="hideMask()">
+            (mouseleave)="hideMask($event)">
                 <div (click)="switchEffect(); toggleFlashlightCursor()" class="wrapper">
                     <input type="checkbox">
                     <label><i class='icon-off'></i></label>
@@ -25,8 +25,9 @@
             </div>    
         }
         <div class="secret-message">{{ "secretMessage" | translate }}</div>
-        <div class="about-me-cont" (mousemove)="onMouseMove($event)"
-        (mouseleave)="hideMask()">
+        <div class="about-me-cont">
+            <div class="hide-secret" (mousemove)="onMouseMove($event)"
+            (mouseleave)="hideMask($event)"></div>
             <span class="about-me-description">{{ "who" | translate }}</span>
             <div class="about-me">
                 <span class="headline">{{ "about" | translate }}</span>
