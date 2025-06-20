@@ -10,7 +10,7 @@ import { Component, OnInit } from '@angular/core';
 })
 export class IntroComponent implements OnInit {
   firstPartText = "< Fullstack-Mindset mit Designerblick -  ";
-  secondPartText = 'für digitale Erlebnisse, die vom ersten Blick bis zum letzten Klick überzeugen. />';
+  secondPartText = 'für digitale Erlebnisse, die vom ersten Blick bis zum letzten Klick verbinden. />';
   displayedText = '';
   displayedLowerText = '';
   fadeOut = false;
