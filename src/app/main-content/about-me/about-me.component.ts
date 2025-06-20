@@ -17,6 +17,7 @@ export class AboutMeComponent implements OnInit {
   translate = inject(TranslationService);
 
   mask = 'none';
+  messageMask = 'none';
   animated = true;
   isFlashlight = false;
   glowActive = false;
@@ -46,12 +47,26 @@ export class AboutMeComponent implements OnInit {
   }
 
   onMouseMove(event: MouseEvent) {
-    const rect = (event.target as HTMLElement).getBoundingClientRect();
-    const x = event.clientX - rect.left;
-    const y = event.clientY - rect.top;
-
-    // Radial mask centered on mouse position
-    this.mask = `radial-gradient(circle 150px at ${x}px ${y}px, transparent 0%, black 100%)`;
+    if (!this.animated) {
+      const target = event.target as HTMLElement;
+      const rect = target.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+    
+      const mask = `radial-gradient(circle 150px at ${x}px ${y}px, transparent 0%, black 100%)`;
+    
+      target.style.setProperty('mask-image', mask);
+      target.style.setProperty('-webkit-mask-image', mask);
+    }
+    // const target = event.target as HTMLElement;
+    // const rect = target.getBoundingClientRect();
+    // const x = event.clientX - rect.left;
+    // const y = event.clientY - rect.top;
+  
+    // const mask = `radial-gradient(circle 150px at ${x}px ${y}px, transparent 0%, black 100%)`;
+  
+    // target.style.setProperty('mask-image', mask);
+    // target.style.setProperty('-webkit-mask-image', mask);
   }
 
   hideMask() {

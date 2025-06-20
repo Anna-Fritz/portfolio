@@ -18,6 +18,7 @@ section {
         padding: 88px 15px 0 15px;
     }
     .main-content {
+        position: relative;
         @include dFlex($jc: space-between, $ai: space-between, $g: 8%);
         width: 100%;
         @media(max-width: 850px) {
@@ -103,29 +104,51 @@ section {
                     width: 100%;
                 }  
             }
-            .secret-message {
-                position: absolute;
-                z-index: 5;
-                width: 56px;
-                top: 32px;
-                left: 32px;
-                font-family: "Karla";
-                font-size: 16px;
-                line-height: 2;
-                font-weight: 700;
-                color: #b9b9c0;
+        }
+        .secret-message {
+            position: absolute;
+            z-index: 1;
+            top: 8%;
+            right: 8vw;
+            font-family: "Karla";
+            font-size: 24px;
+            line-height: 2;
+            font-weight: 700;
+            color: #b9b9c0;
+            @media(max-width: 1150px) {
+                right: 0;
+                font-size: 22px;
+            }
+            @media(max-width: 850px) {
+                width: auto;
+                text-wrap: nowrap;
+                right: auto;
+                top: 35%;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            @media(max-width: 660px) {
+                top: 28%;
+                font-size: 18px !important;
+            }
+            @media(max-width: 450px) {
+                top: 30%;
+                width: 150px;
+                line-height: 1.5;
                 text-wrap: wrap;
                 text-align: center;
-                @media(max-width: 412px) {
-                    top: 14px;
-                    left: 20px;
-                }
+            }
+            @media(max-width: 390px) {
+                top: 26%;
             }
         }
         .about-me-cont{
+            position: relative;
+            z-index: 2;
+            background-color: $bgColor;
             @include dFlex($ai: flex-start, $jc: flex-end);
             flex-direction: column;
-            margin-top: 200px;
+            padding-top: 200px;
             @media(max-width: 850px) {
                 margin-top: 56px;
             }
