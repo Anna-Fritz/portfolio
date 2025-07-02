@@ -2,12 +2,12 @@ import { Component, inject, OnInit } from '@angular/core';
 import { TranslationService } from '../../services/translation.service';
 import { TranslateModule } from '@ngx-translate/core';
 import { ProjectdataService } from '../../services/projectdata.service';
-import { NgIf, NgStyle } from '@angular/common';
+import { NgClass, NgIf, NgStyle } from '@angular/common';
 
 @Component({
   selector: 'app-about-me',
   standalone: true,
-  imports: [TranslateModule, NgStyle, NgIf],
+  imports: [TranslateModule, NgStyle, NgIf, NgClass],
   templateUrl: './about-me.component.html',
   styleUrl: './about-me.component.scss'
 })

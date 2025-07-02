@@ -102,43 +102,27 @@ section {
                 }  
                 @media(max-width: 450px) {
                     width: 100%;
-                }  
+                }
             }
         }
         .secret-message {
             position: absolute;
             z-index: 1;
-            top: 8%;
-            right: 8%;
+            top: 0;
+            right: 0;
+            width: 62%;
+            height: 200px;
             font-family: "Karla";
             font-size: 24px;
             line-height: 2;
             font-weight: 700;
             color: #b9b9c0;
+            @include dFlex($jc: center, $ai: center);
+            @media(min-width: 1440px) {
+                width: 56%;
+            }
             @media(max-width: 1150px) {
-                right: 0;
                 font-size: 20px;
-            }
-            @media(max-width: 850px) {
-                width: auto;
-                text-wrap: nowrap;
-                right: auto;
-                top: 35%;
-                left: 50%;
-                transform: translateX(-50%);
-            }
-            @media(max-width: 660px) {
-                top: 30%;
-                font-size: 18px !important;
-            }
-            @media(max-width: 450px) {
-                width: 150px;
-                line-height: 1.5;
-                text-wrap: wrap;
-                text-align: center;
-            }
-            @media(max-width: 390px) {
-                top: 26%;
             }
         }
         .about-me-cont{
@@ -248,6 +232,9 @@ section {
     &:hover {
         transform: scale(1.1);
     }
+    @media(max-width: 310px) {
+        display: none;
+    }
   }
   
   label {
@@ -341,4 +328,76 @@ section {
 
   body.flashlight-cursor {
     cursor: url('/assets/icons/star.png') 10 10, auto;
+  }
+
+  .secret-german {
+    @media(max-width: 850px) {
+        width: 100%;
+        text-wrap: nowrap;
+        right: auto;
+        top: 31.5% !important;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    @media(max-width: 670px) {
+        top: 25% !important;
+    }
+    @media(max-width: 630px) {
+        top: 30% !important;
+    }
+    @media(max-width: 520px) {
+        width: 150px !important;
+        line-height: 1.5 !important;
+        text-wrap: wrap !important;
+        text-align: center !important;
+        top: 24% !important;
+    }
+    @media(max-width: 450px) {
+        top: 29% !important;
+    }
+    @media (max-width: 410px) {
+        top: 25.5% !important;
+    }
+    @media(max-width: 370px) {
+        top: 21.5% !important;
+    }
+    @media(max-width: 330px) {
+        top: 17% !important;
+    }
+    @media(max-width: 310px) {
+        display: none !important;
+    }
+
+  }
+  .secret-english {
+    @media(max-width: 850px) {
+        width: 100%;
+        text-wrap: nowrap;
+        right: auto;
+        top: 31.5% !important;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    @media(max-width: 630px) {
+        top: 31% !important;
+    }
+    @media(max-width: 520px) {
+        width: 150px !important;
+        line-height: 1.5 !important;
+        text-wrap: wrap !important;
+        text-align: center !important;
+        top: 28% !important;
+    }
+    @media(max-width: 450px) {
+        top: 32% !important;
+    }
+    @media (max-width: 400px) {
+        top: 27% !important;
+    }
+    @media(max-width: 356px) {
+        top: 22.5% !important;
+    }
+    @media(max-width: 310px) {
+        display: none !important;
+    }
   }

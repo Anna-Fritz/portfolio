@@ -24,7 +24,9 @@
                 <div #stripes class="bg-stripes"></div>
             </div>    
         }
-        <div class="secret-message">{{ "secretMessage" | translate }}</div>
+        <div class="secret-message" [ngClass]="{ 'secret-german': !projectdata.isEN, 'secret-english': projectdata.isEN }">
+            <div class="secret-text">{{ "secretMessage" | translate }}</div>
+        </div>
         <div class="about-me-cont">
             <div class="hide-secret" (mousemove)="onMouseMove($event)"
             (mouseleave)="hideMask($event)"></div>
